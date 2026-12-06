@@ -1,0 +1,36 @@
+# Python & Packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environments (uv)
+.venv/
+venv/
+ENV/
+
+# Caches & Linters
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets & API Keys
+.env
+.env.*
+kaggle.json
+.streamlit/secrets.toml
+
+# Raw Data (keep data/processed/*.parquet tracked for Streamlit Cloud deployment)
+data/raw/
+*.csv
+*.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
