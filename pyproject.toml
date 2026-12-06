@@ -1,0 +1,24 @@
+[project]
+name = "f1-performance-reliability-analytics-1950-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aradhya Godambe", email = "aradhyagodambe@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "kagglehub>=1.0.3",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pyarrow>=26.0.1",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+f1-performance-reliability-analytics-1950-2026 = "f1_performance_reliability_analytics_1950_2026:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
